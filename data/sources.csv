@@ -1,0 +1,10 @@
+﻿file,url,sha256,member,member_sha256,other,other_sha256
+0GNSS.data,https://www.dropbox.com/sh/2haoy68xekg95zl/AAAkcN4FwhFxkPY1lXsxbJrxa?dl=1,b265d9983533b2c038ba2ec46c90a4c078bef5119fef128e6b843af3a1bc5fe2,UrbanNav-HK-Medium-Urban-1.ublox.f9p.splitter.nmea,71f8f45731cfddbe0d350881d42f156038aa94b6b5b8cd55e1dc30497b5686bf,UrbanNav-HK-Medium-Urban-1.ublox.f9p.nmea,ff2f53a63ddc13d81bebbeba4808f468bddf07ce6941ec2ed11ec2876c812876
+0GroundTruth.data,https://www.dropbox.com/s/twsvwftucoytfpc/UrbanNav_TST_GT_raw.txt?dl=1,9d48bb497878aafbd17290789560394c72ecafec20c9e0eaff448418695d92bf,,,,
+0Skymask.data,https://www.dropbox.com/s/5wo78fz1k38ak9s/UrbanNav-HK-Medium-Urban-TSTE.csv?dl=1,1359de0d742ca928fe28445c1cb70f6d6e14e2acedfea92245cf2d78cfabf6d5,,,,
+1GNSS.data,https://www.dropbox.com/sh/7ox7718bzcjqtlf/AABH_Kjm65gHQ09K3antBRdua?dl=1,2ce5ffdc984c6a814faa2c2be6c470289e869457d89f9d7a67eeedef3b171efd,UrbanNav-HK-Deep-Urban-1.ublox.f9p.splitter.nmea,bde29ec50f43f1d59a2f9c5c9bb09f27bd2544ffc433df99526345694494330a,UrbanNav-HK-Deep-Urban-1.ublox.f9p.nmea,661493761b1d80b91e381623c7aac9943aeb8e7f84488bc4ad1c19df2a147251
+1GroundTruth.data,https://www.dropbox.com/s/ej2mkue2w3r36s2/UrbanNav_whampoa_raw.txt?dl=1,cb35bc9ebfb171147d290672a46b9d7426475501c922d84ae81edde92c3ba272,,,,
+1Skymask.data,https://www.dropbox.com/s/gd9j29t1qjv78aq/UrbanNav-HK-Deep-Urban-WP.csv?dl=1,872ae7528e3fe9a68c2b12de5a56eb9e28e1f82634199c6c55d1cff0a0f14403,,,,
+2GNSS.data,https://www.dropbox.com/sh/xej1cxv3a0erffc/AADfhRODJk__Z49WC1R0Nw5ea?dl=1,e5d5ae3a16d47cf3c94f25d7694e91903bbd06f6855959ab0f60c97273ed18e4,UrbanNav-HK-Harsh-Urban-1.ublox.f9p.splitter.nmea,f58fb7280fd754c24001f77669125bf6e68709c8288e2701e24a5f1d51941f25,UrbanNav-HK-Harsh-Urban-1.ublox.f9p.nmea,268ff333d2894206fc446000a48b696e84978b32c91ea2fc79ae07ed6e5982e8
+2GroundTruth.data,https://www.dropbox.com/s/zqmxgf59bp7en6c/UrbanNav_mongkok_GT_part_raw.txt?dl=1,a05edc4641623a3ddf5d04fe9f36262bf7ae76ce9c87953d5c7840790324a317,,,,
+2Skymask.data,https://www.dropbox.com/s/dnio9cyc19zmo8a/UrbanNav-HK-Harsh-Urban-MK.csv?dl=1,472fad7dc4155f511ac245f4afed4578ae1a826c1397a0750b0e533c3d562dfb,,,,

@@ -1,0 +1,8 @@
+numpy==2.4.6
+scipy==1.18.0
+pandas==3.0.3
+pyproj==3.7.2
+shapely==2.1.2
+mpmath==1.4.1
+matplotlib==3.11.0
+rasterio==1.5.1

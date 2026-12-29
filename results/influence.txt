@@ -1,0 +1,11 @@
+    city method    ch excluded  paths        av  above  duration
+36    FT  entry  GGAB       MK    200  0.000000      0   564.805
+37    FT  entry  GGAB      TST    200  0.141933    200   564.805
+38    FT  entry  GGAB       WH    200  0.213741    200   564.805
+39    FT  entry  GGAB     none    200  0.139598    200   564.805
+180   HK  entry  GGAB       MK     10  0.000000      0   309.900
+181   HK  entry  GGAB      TST     10  0.098458     10   309.900
+182   HK  entry  GGAB       WH     10  0.141956     10   309.900
+183   HK  entry  GGAB     none     10  0.091770     10   309.900
+MK-SPPB above 100 5 p95 below 100 40.613960498882605
+NLL, subset 8.455179709609913

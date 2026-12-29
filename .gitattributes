@@ -1,0 +1,2 @@
+# Keep the checked file bytes identical on all platforms.
+* -text

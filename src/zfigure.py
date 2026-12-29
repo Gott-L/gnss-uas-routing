@@ -1,0 +1,20 @@
+from plot import *
+def zfigure():
+    fig,(a,b)=plt.subplots(1,2,figsize=(8,3.05),layout='constrained',gridspec_kw={'width_ratios':[1.4,1]})
+    d=read('zurich_blocks').query("height=='10m'")
+    a.plot(d.window,d['max'],lw=1.5,c=navy)
+    a.scatter(d.window,d['max'],c=np.where(d['max']>10,red,teal),s=19,zorder=4)
+    a.axhline(10,color=red,ls='--',lw=1);a.axhline(25,color=navy,ls=':',lw=1)
+    a.set_xticks([1,10,20,30,40,45]);a.set_xlim(.25,45.75);a.set_ylim(0,27)
+    a.set(xlabel='Consecutive 60-pair block',ylabel='Peak discrepancy (m)')
+    a.set_title('a   Observed flight record')
+    z=read('zurich_model').query('training=="B"')
+    x=[z[z.method=='flat'].iloc[0].coverage,*z[z.method=='mask'].coverage]
+    p=b.barh(np.arange(5),np.array(x)*100,color=[navy]+[teal]*3+[blue],height=.56)
+    b.set_yticks(range(5),['Constant','5 m','10 m','15 m','Camera Z'])
+    b.invert_yaxis();b.axvline(95,color=red,ls='--',lw=1.2)
+    b.set_xlim(0,101);b.set_xlabel('Pairs inside region (%)')
+    for i,v in enumerate(x): b.text(v*100-4,i,'%.1f'%(100*v),ha='right',va='center',color='white',fontweight='bold',fontsize=9)
+    b.set_title('b   Nominal 95% region')
+    savefig('zurich')
+if __name__=='__main__':zfigure()
